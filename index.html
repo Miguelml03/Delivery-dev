@@ -6,135 +6,161 @@
 -->
 <html>
 	<head>
-		<title>Alpha by HTML5 UP</title>
+		<title>FlashDelivery - Super-App de Última Milla</title>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 		<link rel="stylesheet" href="assets/css/main.css" />
+		<link rel="stylesheet" href="assets/css/flashdelivery.css" />
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
 	</head>
 	<body class="landing is-preload">
 		<div id="page-wrapper">
 
 			<!-- Header -->
-				<header id="header" class="alt">
-					<h1><a href="index.html">Alpha</a> by HTML5 UP</h1>
+				<header id="header" class="alt animate__animated animate__fadeInDown">
+					<h1><a href="index.html">FlashDelivery</a></h1>
 					<nav id="nav">
 						<ul>
-							<li><a href="index.html">Home</a></li>
+							<li><a href="index.html">Inicio</a></li>
 							<li>
-								<a href="#" class="icon solid fa-angle-down">Layouts</a>
+								<a href="#" class="icon solid fa-angle-down">Servicios</a>
 								<ul>
-									<li><a href="generic.html">Generic</a></li>
-									<li><a href="contact.html">Contact</a></li>
-									<li><a href="elements.html">Elements</a></li>
-									<li>
-										<a href="#">Submenu</a>
-										<ul>
-											<li><a href="#">Option One</a></li>
-											<li><a href="#">Option Two</a></li>
-											<li><a href="#">Option Three</a></li>
-											<li><a href="#">Option Four</a></li>
-										</ul>
-									</li>
+									<li><a href="generic.html">Para Usuarios</a></li>
+									<li><a href="contact.html">Soporte</a></li>
+									<li><a href="elements.html">Componentes</a></li>
 								</ul>
 							</li>
-							<li><a href="#" class="button">Sign Up</a></li>
+							<li><a href="#" class="button">Ingresar</a></li>
 						</ul>
 					</nav>
 				</header>
 
 			<!-- Banner -->
-				<section id="banner">
-					<h2>Alpha</h2>
-					<p>Another fine responsive site template freebie by HTML5 UP.</p>
-					<ul class="actions special">
-						<li><a href="#" class="button primary">Sign Up</a></li>
-						<li><a href="#" class="button">Learn More</a></li>
-					</ul>
+				<section id="banner" class="animate__animated animate__fadeIn">
+					<h2>Lo que necesites, en tu puerta en minutos</h2>
+					<form class="delivery-search animate__animated animate__zoomIn animate__delay-1s">
+						<input type="text" placeholder="Introduce tu dirección de entrega" />
+						<button type="submit" class="button primary">Explorar Tiendas</button>
+					</form>
 				</section>
+
+			<!-- Progress Tracker -->
+				<div class="progress-tracker animate__animated animate__fadeInUp animate__delay-1s">
+					<div class="progress-step active">
+						<div class="step-icon"><i class="fas fa-check"></i></div>
+						<div class="step-label">Recibido</div>
+					</div>
+					<div class="progress-step active">
+						<div class="step-icon"><i class="fas fa-fire"></i></div>
+						<div class="step-label">Preparando</div>
+					</div>
+					<div class="progress-step">
+						<div class="step-icon"><i class="fas fa-motorcycle"></i></div>
+						<div class="step-label">En Camino</div>
+					</div>
+				</div>
 
 			<!-- Main -->
 				<section id="main" class="container">
 
-					<section class="box special">
+					<section class="box special features animate__animated animate__fadeInUp">
 						<header class="major">
-							<h2>Introducing the ultimate mobile app
-							<br />
-							for doing stuff with your phone</h2>
-							<p>Blandit varius ut praesent nascetur eu penatibus nisi risus faucibus nunc ornare<br />
-							adipiscing nunc adipiscing. Condimentum turpis massa.</p>
+							<h2>Categorías Principales</h2>
 						</header>
-						<span class="image featured"><img src="images/pic01.jpg" alt="" /></span>
-					</section>
-
-					<section class="box special features">
 						<div class="features-row">
 							<section>
-								<span class="icon solid major fa-bolt accent2"></span>
-								<h3>Magna etiam</h3>
-								<p>Integer volutpat ante et accumsan commophasellus sed aliquam feugiat lorem aliquet ut enim rutrum phasellus iaculis accumsan dolore magna aliquam veroeros.</p>
+								<span class="icon solid major fa-utensils"></span>
+								<h3>Restaurantes</h3>
+								<p>Tus platos favoritos calientes y directos a tu mesa en minutos. Amplia variedad gastronómica.</p>
 							</section>
 							<section>
-								<span class="icon solid major fa-chart-area accent3"></span>
-								<h3>Ipsum dolor</h3>
-								<p>Integer volutpat ante et accumsan commophasellus sed aliquam feugiat lorem aliquet ut enim rutrum phasellus iaculis accumsan dolore magna aliquam veroeros.</p>
+								<span class="icon solid major fa-shopping-cart"></span>
+								<h3>Supermercado</h3>
+								<p>Tus compras del hogar al instante. Frutas, verduras y despensa fresca sin salir de casa.</p>
 							</section>
 						</div>
 						<div class="features-row">
 							<section>
-								<span class="icon solid major fa-cloud accent4"></span>
-								<h3>Sed feugiat</h3>
-								<p>Integer volutpat ante et accumsan commophasellus sed aliquam feugiat lorem aliquet ut enim rutrum phasellus iaculis accumsan dolore magna aliquam veroeros.</p>
+								<span class="icon solid major fa-pills"></span>
+								<h3>Farmacia 24/7</h3>
+								<p>Medicamentos y productos de cuidado personal disponibles a cualquier hora del día o la noche.</p>
 							</section>
 							<section>
-								<span class="icon solid major fa-lock accent5"></span>
-								<h3>Enim phasellus</h3>
-								<p>Integer volutpat ante et accumsan commophasellus sed aliquam feugiat lorem aliquet ut enim rutrum phasellus iaculis accumsan dolore magna aliquam veroeros.</p>
+								<span class="icon solid major fa-box-open"></span>
+								<h3>Mensajería Express</h3>
+								<p>Envía paquetes, documentos o regalos de forma segura con seguimiento GPS en tiempo real.</p>
 							</section>
 						</div>
 					</section>
 
+					<!-- Flash Offers -->
 					<div class="row">
-						<div class="col-6 col-12-narrower">
-
-							<section class="box special">
-								<span class="image featured"><img src="images/pic02.jpg" alt="" /></span>
-								<h3>Sed lorem adipiscing</h3>
-								<p>Integer volutpat ante et accumsan commophasellus sed aliquam feugiat lorem aliquet ut enim rutrum phasellus iaculis accumsan dolore magna aliquam veroeros.</p>
-								<ul class="actions special">
-									<li><a href="#" class="button alt">Learn More</a></li>
-								</ul>
+						<div class="col-12">
+							<section class="box special offers animate__animated animate__fadeInUp">
+								<header class="major">
+									<h2>Ofertas Flash del Momento <i class="fas fa-bolt" style="color:var(--flash-primary);"></i></h2>
+									<p>Terminan en: <span id="flash-timer" style="font-weight:bold; color:var(--flash-primary); font-size:1.2em;">02:15:30</span></p>
+								</header>
+								<div class="row">
+									<div class="col-6 col-12-narrower">
+										<span class="image featured"><img src="images/offer-1.png" alt="Gourmet Burger" style="border-radius:12px;" /></span>
+										<h3>Mega Burger Gourmet 50% OFF</h3>
+										<p>La hamburguesa más jugosa de la ciudad con queso fundido y vegetales frescos. Solo por tiempo limitado.</p>
+										<ul class="actions special">
+											<li><a href="#" class="button primary">Pedir Ahora</a></li>
+										</ul>
+									</div>
+									<div class="col-6 col-12-narrower">
+										<span class="image featured"><img src="images/offer-2.png" alt="Premium Sushi" style="border-radius:12px;" /></span>
+										<h3>Sushi Premium 2x1</h3>
+										<p>Disfruta de la mejor selección de rolls de salmón y aguacate. Frescura garantizada en tu puerta.</p>
+										<ul class="actions special">
+											<li><a href="#" class="button primary">Pedir Ahora</a></li>
+										</ul>
+									</div>
+								</div>
 							</section>
-
 						</div>
-						<div class="col-6 col-12-narrower">
+					</div>
 
-							<section class="box special">
-								<span class="image featured"><img src="images/pic03.jpg" alt="" /></span>
-								<h3>Accumsan integer</h3>
-								<p>Integer volutpat ante et accumsan commophasellus sed aliquam feugiat lorem aliquet ut enim rutrum phasellus iaculis accumsan dolore magna aliquam veroeros.</p>
-								<ul class="actions special">
-									<li><a href="#" class="button alt">Learn More</a></li>
-								</ul>
+					<!-- Testimonials -->
+					<div class="row">
+						<div class="col-12">
+							<section class="box special animate__animated animate__fadeInUp">
+								<header class="major">
+									<h2>Lo que dicen nuestros usuarios</h2>
+								</header>
+								<div class="row">
+									<div class="col-6 col-12-narrower testimonial-card">
+										<img src="images/avatar-1.png" alt="Usuario 1" class="avatar-img" />
+										<h4>"Increíblemente rápido"</h4>
+										<p>"Pedí mi cena y literalmente llegó caliente y fresca en menos de 20 minutos. La interfaz para rastrear al repartidor es una locura."</p>
+									</div>
+									<div class="col-6 col-12-narrower testimonial-card">
+										<img src="images/avatar-2.png" alt="Usuario 2" class="avatar-img" />
+										<h4>"El mejor servicio"</h4>
+										<p>"Como profesional con poco tiempo, FlashDelivery me salvó. Los productos del supermercado llegaron impecables."</p>
+									</div>
+								</div>
 							</section>
-
 						</div>
 					</div>
 
 				</section>
 
 			<!-- CTA -->
-				<section id="cta">
+				<section id="cta" class="animate__animated animate__fadeIn">
 
-					<h2>Sign up for beta access</h2>
-					<p>Blandit varius ut praesent nascetur eu penatibus nisi risus faucibus nunc.</p>
+					<h2>Descarga FlashDelivery hoy</h2>
+					<p>Ingresa tu correo para recibir un enlace de descarga y tu primer envío gratis.</p>
 
 					<form>
 						<div class="row gtr-50 gtr-uniform">
 							<div class="col-8 col-12-mobilep">
-								<input type="email" name="email" id="email" placeholder="Email Address" />
+								<input type="email" name="email" id="email" placeholder="Correo Electrónico" />
 							</div>
 							<div class="col-4 col-12-mobilep">
-								<input type="submit" value="Sign Up" class="fit" />
+								<input type="submit" value="Obtener Enlace" class="fit" />
 							</div>
 						</div>
 					</form>
@@ -147,15 +173,18 @@
 						<li><a href="#" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
 						<li><a href="#" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>
 						<li><a href="#" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
-						<li><a href="#" class="icon brands fa-github"><span class="label">Github</span></a></li>
-						<li><a href="#" class="icon brands fa-dribbble"><span class="label">Dribbble</span></a></li>
-						<li><a href="#" class="icon brands fa-google-plus"><span class="label">Google+</span></a></li>
 					</ul>
 					<ul class="copyright">
-						<li>&copy; Untitled. All rights reserved.</li><li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
+						<li>&copy; FlashDelivery. Todos los derechos reservados.</li><li>Plantilla base: <a href="http://html5up.net">HTML5 UP</a></li>
 					</ul>
 				</footer>
 
+		</div>
+
+		<!-- FlashBot AI -->
+		<div id="flashbot">
+			<div class="flashbot-tooltip">FlashBot: ¿Hambre? Yo te ayudo.</div>
+			<div class="flashbot-btn"><i class="fas fa-robot"></i></div>
 		</div>
 
 		<!-- Scripts -->
@@ -166,6 +195,34 @@
 			<script src="assets/js/breakpoints.min.js"></script>
 			<script src="assets/js/util.js"></script>
 			<script src="assets/js/main.js"></script>
+			
+			<script>
+				// Flash Offers Timer Logic
+				function startTimer(duration, display) {
+					var timer = duration, hours, minutes, seconds;
+					setInterval(function () {
+						hours = parseInt((timer / 3600) % 24, 10);
+						minutes = parseInt((timer / 60) % 60, 10);
+						seconds = parseInt(timer % 60, 10);
+
+						hours = hours < 10 ? "0" + hours : hours;
+						minutes = minutes < 10 ? "0" + minutes : minutes;
+						seconds = seconds < 10 ? "0" + seconds : seconds;
+
+						display.textContent = hours + ":" + minutes + ":" + seconds;
+
+						if (--timer < 0) {
+							timer = duration; // Reset for demo purposes
+						}
+					}, 1000);
+				}
+
+				window.onload = function () {
+					var twoHours = 60 * 60 * 2 + 15 * 60 + 30, // 02:15:30
+						display = document.querySelector('#flash-timer');
+					startTimer(twoHours, display);
+				};
+			</script>
 
 	</body>
 </html>
